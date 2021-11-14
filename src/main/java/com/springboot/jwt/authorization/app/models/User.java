@@ -1,4 +1,4 @@
-package com.springboot.jwt.authorization.app.model;
+package com.springboot.jwt.authorization.app.models;
 
 import lombok.Data;
 
